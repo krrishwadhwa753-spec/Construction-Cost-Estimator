@@ -1,0 +1,38 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Construction Cost Estimator</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <main class="container">
+    <header>
+      <p class="eyebrow">STUDENT PROJECT</p>
+      <h1>Construction Cost Estimator</h1>
+      <p class="intro">A simple browser-based tool for estimating material and labour costs for a small construction task.</p>
+    </header>
+
+    <section class="panel">
+      <h2>Estimate items</h2>
+      <p class="hint">Enter a description, quantity and unit cost. The line total and project total update automatically.</p>
+      <div class="table-wrap">
+        <table>
+          <thead><tr><th>Description</th><th>Quantity</th><th>Unit cost ($)</th><th>Line total</th><th></th></tr></thead>
+          <tbody id="items"></tbody>
+        </table>
+      </div>
+      <button id="add-item" type="button">Add item</button>
+    </section>
+
+    <section class="summary" aria-live="polite">
+      <div><span>Subtotal</span><strong id="subtotal">$0.00</strong></div>
+      <div class="total"><span>Estimated total</span><strong id="total">$0.00</strong></div>
+    </section>
+    <p class="disclaimer">For learning and preliminary estimating only. Actual construction costs depend on project scope, location, specifications, supplier quotes, labour conditions and applicable requirements.</p>
+    <footer>Made as an introductory construction management and web development project.</footer>
+  </main>
+  <script src="script.js"></script>
+</body>
+</html>
